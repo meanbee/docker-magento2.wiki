@@ -1,0 +1,1 @@
+Documentation in progress. Check out https://github.com/meanbee/magento2-csspreload while you wait.
